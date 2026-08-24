@@ -19,7 +19,7 @@ public sealed class BillingReportGenerator
 
         var discountRate = request.MemberTier switch
         {
-            MemberTier.Gold => 0.05m,
+            MemberTier.Gold => 0.06m,
             MemberTier.Silver => 0.02m,
             _ => 0m,
         };
